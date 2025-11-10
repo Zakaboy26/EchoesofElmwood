@@ -1,0 +1,393 @@
+:root {
+    --dynamic-font-size: 16px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+}
+.page-title {
+    margin-top: 150px;
+    font-size: 5rem;
+    font-weight: bold;
+    text-align: center;
+    color: #e74c3c;
+    text-transform: uppercase;
+    text-shadow:
+            0 0 10px rgba(255, 0, 0, 0.8),
+            0 0 20px rgba(255, 0, 0, 0.6),
+            0 0 30px rgba(255, 0, 0, 0.4),
+            0 0 40px rgba(255, 0, 0, 0.3);
+}
+.home {
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-size: var(--dynamic-font-size);
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 80px;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    background: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    z-index: 100;
+}
+
+.nav-btn {
+    background: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: #c0392b;
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(231, 76, 60, 0.6);
+}
+
+/* Title */
+.page-title {
+    font-size: calc(var(--dynamic-font-size) * 6);
+    margin-top: 150px;
+    font-weight: bold;
+    text-align: center;
+    color: #e74c3c;
+    text-transform: uppercase;
+    text-shadow: 0 0 20px rgba(255, 0, 0, 0.8), 0 0 30px rgba(255, 0, 0, 0.6);
+}
+
+
+.username-display {
+    font-size: calc(var(--dynamic-font-size) * 3);
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #333, #444);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    user-select: none;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 5px);
+    right: 0;
+    background: #222;
+    border: 1px solid #555;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    padding: 10px 0;
+    min-width: 150px;
+}
+
+.dropdown-item {
+    font-size: var(--dynamic-font-size);
+    color: white;
+    padding: 10px 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background: #444;
+}
+
+/* Accessibility Buttons */
+.controls {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transform: translateY(-50%);
+}
+
+.control-btn {
+    font-size: calc(var(--dynamic-font-size) * 1);
+    background: #e74c3c;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.control-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 10px rgba(231, 76, 60, 0.8);
+}
+
+
+.home-container {
+    margin-top: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.home-btn {
+    font-size: calc(var(--dynamic-font-size) * 1.5);
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    padding: 20px 80px;
+    text-transform: uppercase;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* Subtle glow */
+    box-shadow:
+            0 0 10px rgba(231, 76, 60, 0.5),
+            0 0 20px rgba(231, 76, 60, 0.3);
+}
+
+.home-btn:hover {
+    transform: scale(1.05);
+    box-shadow:
+            0 0 15px rgba(231, 76, 60, 0.7),
+            0 0 25px rgba(231, 76, 60, 0.5);
+}
+
+
+.control-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* Subtle glow */
+    box-shadow:
+            0 0 8px rgba(231, 76, 60, 0.5),
+            0 0 12px rgba(231, 76, 60, 0.3);
+}
+
+.control-btn:hover {
+    transform: scale(1.1);
+    box-shadow:
+            0 0 12px rgba(231, 76, 60, 0.7),
+            0 0 18px rgba(231, 76, 60, 0.5);
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 3rem;
+    }
+
+    .home-btn {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+
+    .control-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+}
+/* Other existing styles in your CSS */
+
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Username Dropdown */
+.username-dropdown {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+}
+
+
+.username-display {
+    font-size: 1rem;
+    color: #f80202;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #333, #444);
+    box-shadow: 0 4px 6px rgba(189, 10, 10, 0.3);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 15px);
+    right: 0;
+    background: #d91212;
+    border: 1px solid #555;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(187, 17, 17, 0.5);
+    padding: 10px 0;
+    min-width: 150px;
+    z-index: 100;
+}
+
+/* Dropdown Item */
+.dropdown-item {
+    color: white;
+    padding: 10px 15px;
+    font-size: 1rem;
+    text-align: left;
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border-radius: 5px;
+}
+
+.dropdown-item:hover {
+    background: #444;
+}
+.countdown {
+    font-size: 18px;
+    color: red;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--accent-red);
+}
+
+.header-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background: #222;
+    color: #fff;
+}
+
+.username-display {
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.username-display:hover {
+    background: rgba(220, 38, 38, 0.1);
+}
+
+.user-header {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    z-index: 100;
+    background: linear-gradient(135deg, #333, #444);
+    padding: 10px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-text {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.edit-profile-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-profile-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(231, 76, 60, 0.4);
+}

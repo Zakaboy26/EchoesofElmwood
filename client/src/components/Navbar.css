@@ -1,0 +1,153 @@
+.navbar {
+    background-color: #000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-link {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #e53935;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    display: inline-block;
+    min-width: 100px;
+}
+
+.navbar-link:hover {
+    background-color: #c62828;
+    transform: scale(1.05);
+    color: white;
+}
+
+.navbar-links, .navbar-logout {
+    display: flex;
+    gap: 15px;
+}
+
+/* Adjustments for navbar layout */
+.navbar-links {
+    flex: 1;
+    justify-content: flex-start;
+}
+
+.navbar-logout {
+    justify-content: flex-end;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .navbar-link {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    .navbar-links, .navbar-logout {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .profile-button-content {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .navbar-avatar {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+.content-wrapper {
+    padding-top: 75px;
+}
+
+.headerContainer {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 22px;
+    text-align: center;
+}
+
+/* Additional styling for transparent navbar effect */
+.episode-container {
+    margin-top: 50px;
+}
+
+.profile-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #1a1a1a;
+}
+
+.profile-button-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #333;
+    border: 1px solid #e53935;
+}
+
+.navbar-avatar-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.navbar-avatar-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #333;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.profile-link:hover {
+    background-color: #2a2a2a;
+}

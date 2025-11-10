@@ -1,0 +1,11 @@
+export const ResponsiveContainer = ({ children }) => <div data-testid="responsive-container">{children}</div>;
+export const AreaChart = ({ children }) => <div data-testid="area-chart">{children}</div>;
+export const Area = () => <div data-testid="area" />;
+export const BarChart = ({ children }) => <div data-testid="bar-chart">{children}</div>;
+export const Bar = () => <div data-testid="bar" />;
+export const XAxis = () => <div data-testid="x-axis" />;
+export const YAxis = () => <div data-testid="y-axis" />;
+export const CartesianGrid = () => <div data-testid="cartesian-grid" />;
+export const Tooltip = () => <div data-testid="tooltip" />;
+export const ScatterChart = ({ children }) => <div data-testid="scatter-chart">{children}</div>;
+export const Scatter = () => <div data-testid="scatter" />;

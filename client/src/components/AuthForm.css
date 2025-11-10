@@ -1,0 +1,270 @@
+/* AuthForm.css */
+
+/* Global body styling */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #0b0b0b;
+    color: #f2f2f2; /* Light text color for readability */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Main container styling */
+.auth-container {
+    background: linear-gradient(135deg, #1c1c1c, #292929);
+    border: 2px solid #bb2525; /* Red border for contrast */
+    border-radius: 12px;
+    padding: 2.5rem;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Header styling */
+.auth-container h1 {
+    font-size: 2.2rem;
+    color: #e63946; /* Bold red color */
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Vertically stack inputs, buttons, and other form elements */
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Tooltip Styling */
+.tooltip {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.tooltip .tooltip-text {
+    visibility: hidden;
+    width: 200px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -100px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 0.9rem;
+}
+
+.tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Input fields styling */
+.auth-container input[type="text"],
+.auth-container input[type="email"],
+.auth-container input[type="password"] {
+    width: 90%;
+    max-width: 300px;
+    padding: 0.7rem;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #1a1a1a;
+    color: #f2f2f2;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Focus effect on input fields */
+.auth-container input:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 8px rgba(230, 57, 70, 0.6);
+}
+
+/* Submit button styling */
+.auth-container button {
+    width: 90%;
+    max-width: 300px;
+    background-color: #e63946;
+    color: #f2f2f2;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem; /* Adds space between button and next section */
+}
+
+/* Hover effect on submit button */
+.auth-container button:hover {
+    background-color: #bb2525;
+    box-shadow: 0 0 8px rgba(187, 37, 37, 0.5);
+}
+
+/* Error message styling */
+.auth-container .error-message {
+    color: #ff4d4d;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/* Footer styling */
+.auth-container .auth-footer {
+    margin-top: 1.8rem;
+    font-size: 0.9rem;
+    color: #9e9e9e;
+}
+
+/* Footer link styling */
+.auth-container .auth-footer a {
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect on footer link */
+.auth-container .auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Back button styling */
+.auth-container .back-button {
+    margin-top: 1.8rem;
+    width: 90%;
+    max-width: 300px;
+    background-color: transparent;
+    border: 1px solid #e63946;
+    color: #e63946;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on back button */
+.auth-container .back-button:hover {
+    background-color: #e63946;
+    color: #f2f2f2;
+}
+
+/* Success message styling */
+.auth-container .success-message {
+    color: #4caf50;
+    font-size: 0.9rem;
+}
+
+/* Spinner Styling */
+.auth-container .loading-spinner {
+    margin-top: 20px;
+}
+
+/* Ensure the spinner is centered */
+.auth-container .spinner {
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Remember Me Checkbox */
+.remember-me-container {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.remember-me-container input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: #e63946; /* Red accent color for the checkbox */
+}
+
+.remember-me-container label {
+    color: #f2f2f2;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.remember-me-container label:hover {
+    text-decoration: underline;
+}
+
+/* Role Selection Checkbox */
+.role-selection-container {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.role-selection-container input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: #e63946; /* Red accent color for the checkbox */
+}
+
+.role-selection-container label {
+    color: #f2f2f2;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.role-selection-container label:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .auth-container {
+        padding: 1.5rem;
+        width: 100%;
+    }
+
+    .auth-container h1 {
+        font-size: 1.8rem;
+    }
+
+    .auth-container input,
+    .auth-container button {
+        width: 80%;
+    }
+
+    .tooltip .tooltip-text {
+        width: 150px;
+    }
+
+    .repeat-message-btn {
+        background-color: #e11d48;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 15px;
+        font-size: 1rem;
+    }
+
+    .repeat-message-btn:hover {
+        background-color: #9f1239;
+    }
+
+}

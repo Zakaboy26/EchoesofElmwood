@@ -1,0 +1,97 @@
+.dashboard-container {
+    height: 100vh;
+    width: 100%;
+    background-color: #121212;
+    color: #ffffff;
+    padding: 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    margin-top: 60px;
+}
+
+.dashboard-title {
+    font-size: 4.5rem; /* Big title */
+    font-weight: bold;
+    text-align: center;
+    color: #ffffff;
+    text-shadow:
+            0 0 10px rgba(255, 0, 0, 0.7),
+            0 0 20px rgba(255, 0, 0, 0.8),
+            0 0 30px rgba(255, 0, 0, 0.9),
+            0 0 40px #ff0000,
+            0 0 50px #ff0000,
+            0 0 60px #ff0000,
+            0 0 70px #ff0000;
+    margin-bottom: 3rem;
+    animation: glowEffectRed 2s infinite alternate;
+}
+
+/* Animation for glowing effect */
+@keyframes glowEffectRed {
+    0% {
+        text-shadow:
+                0 0 10px rgba(255, 0, 0, 0.7),
+                0 0 20px rgba(255, 0, 0, 0.8),
+                0 0 30px rgba(255, 0, 0, 0.9),
+                0 0 40px #ff0000,
+                0 0 50px #ff0000,
+                0 0 60px #ff0000,
+                0 0 70px #ff0000;
+    }
+    100% {
+        text-shadow:
+                0 0 20px rgba(255, 0, 0, 0.9),
+                0 0 30px rgba(255, 0, 0, 1),
+                0 0 40px rgba(255, 0, 0, 1),
+                0 0 50px #ff6666,
+                0 0 60px #ff6666,
+                0 0 70px #ff6666,
+                0 0 80px #ff6666;
+    }
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    width: 90%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.dashboard-card {
+    background-color: #1e1e1e;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3), 0 0 5px rgba(255, 0, 0, 0.6) inset;
+    border: 2px solid rgba(255, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    min-height: 500px;
+    overflow: hidden;
+    position: relative;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.7), 0 0 10px rgba(255, 0, 0, 0.9) inset;
+}
+
+.dashboard-card h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+}
+
+.chart-container {
+    flex: 1;
+    min-height: 350px;
+    width: 100%;
+}

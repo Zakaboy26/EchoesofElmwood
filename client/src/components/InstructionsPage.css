@@ -1,0 +1,594 @@
+.App {
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.App > div {
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    /* Defining theme colors for the application */
+    --primary-color: #dc2626;
+    --secondary-color: #991b1b;
+    --bg-dark: #0c0a0a;
+    --bg-card: #1a1313;
+    --text-primary: #f8f8f8;
+    --text-secondary: #9ca3af;
+    --accent-red: #ef4444;
+}
+
+.instructions-main {
+    min-height: 100vh;
+    width: 100%;
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    overflow-x: hidden;
+    padding: 0 18px;
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.content-wrapper {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15px 0;
+    position: relative;
+
+
+}
+
+.game-title {
+    /* Stylish gradient title with text shadow for emphasis */
+    font-size: 2.6rem;
+    font-weight: 800;
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #ff3434 0%,
+        #dc2626 45%,
+        #991b1b 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.25),
+        0 0 35px rgba(220, 38, 38, 0.25);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.instruction-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.chapter {
+    /* Cards with smooth hover animation */
+    background: var(--bg-card);
+    border-radius: 15px;
+    padding: 15px;
+    flex: 1 1 200px;
+    min-width: 180px;
+    max-width: 210px;
+    transition: all 0.25s ease;
+    animation: slideIn 0.5s ease-out;
+    animation-fill-mode: backwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+}
+
+.chapter:nth-child(1) { animation-delay: 0.1s; }
+.chapter:nth-child(2) { animation-delay: 0.2s; }
+.chapter:nth-child(3) { animation-delay: 0.3s; }
+.chapter:nth-child(4) { animation-delay: 0.4s; }
+.chapter:nth-child(5) { animation-delay: 0.5s; }
+
+.chapter:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 15px rgba(220, 38, 38, 0.25);
+    background: #241818;
+}
+
+.chapter-number {
+    font-size: 0.9rem;
+    color: var(--accent-red);
+    font-weight: 600;
+    padding: 5px 9px;
+    background: rgba(220, 38, 38, 0.15);
+    border-radius: 12px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(220, 38, 38, 0.3);
+}
+
+h2 {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.gothic-list {
+    /* Custom list with arrow indicators for items */
+    list-style: none;
+    padding: 0;
+}
+
+.gothic-list li {
+    margin: 8px 0;
+    padding-left: 22px;
+    position: relative;
+    color: var(--text-secondary);
+}
+
+.gothic-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent-red);
+}
+
+.command-box {
+    display: grid;
+    gap: 12px;
+}
+
+.command-item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.command {
+    background: rgba(220, 38, 38, 0.1);
+    color: var(--accent-red);
+    padding: 7px 13px;
+    border-radius: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+}
+
+.quick-reference {
+    margin-top: 18px;
+    text-align: center;
+    padding-top: 18px;
+    border-top: 1px solid rgba(220, 38, 38, 0.2);
+    position: relative;
+}
+
+.quick-reference h3 {
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.8px;
+}
+
+.reference-grid {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.reference-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.key-command {
+    background: var(--primary-color);
+    color: var(--text-primary);
+    padding: 7px 15px;
+    border-radius: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    box-shadow: 0 0 15px rgba(220, 38, 38, 0.15);
+    transition: box-shadow 0.3s ease;
+}
+
+.key-command:hover {
+    box-shadow: 0 0 20px rgba(220, 38, 38, 0.25);
+}
+
+.key-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.3px;
+    font-weight: 400;
+}
+
+/* Responsive grid layout for voice command tips */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 14px;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.tip-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    background: rgba(220, 38, 38, 0.1);
+    border-radius: 10px;
+    transition: background 0.2s ease, transform 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.tip-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent-red), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.9s ease;
+}
+
+.tip-item:hover::before {
+    transform: translateX(100%);
+}
+
+.tip-item:hover {
+    background: rgba(220, 38, 38, 0.2);
+    transform: translateY(-2px);
+    transition: background 0.9s ease, transform 0.9s ease;
+}
+
+.tip-label {
+    color: var(--accent-red);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.tip-desc {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.voice-tips {
+    margin-top: 18px;
+    text-align: center;
+    padding-top: 18px;
+    border-top: 1px solid rgba(220, 38, 38, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.voice-tips h3 {
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+}
+
+.bottom-section {
+    margin-top: 20px;
+}
+
+@media screen and (max-height: 800px) {
+    .game-title {
+        font-size: 2.4rem;
+        margin-bottom: 18px;
+    }
+
+    .chapter {
+        padding: 12px;
+    }
+
+    .tips-grid {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .tip-item {
+        padding: 15px;
+    }
+}
+
+.instructions-main::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23noise)' opacity='0.015'/%3E%3C/svg%3E");
+    pointer-events: none;
+}
+
+.chapter:focus-within {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-red);
+}
+
+.chapter:active {
+    transform: scale(0.98);
+}
+
+.version-tag {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.2);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.chapter::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -15px;
+    width: 15px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--accent-red), transparent);
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+.chapter:last-child::after {
+    display: none;
+}
+
+.command:focus,
+.key-command:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-red), 0 0 15px rgba(220, 38, 38, 0.3);
+}
+
+
+.section-marker {
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    width: 3px;
+    height: 30px;
+    background: var(--accent-red);
+    transform: translateY(-50%);
+    opacity: 0.5;
+    border-radius: 3px;
+}
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 1000;
+}
+
+.scroll-progress-bar {
+    height: 100%;
+    background: var(--accent-red);
+    width: 0;
+    transition: width 0.1s ease;
+}
+
+.title-container {
+    display: flex;
+    align-items: center;
+    
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    margin-top: 0;
+    padding: 20px;
+    padding-left: 160px;
+}
+
+.chapter-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.read-button {
+    background: transparent;
+    border: none;
+    color: var(--accent-red);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.read-button:hover {
+    background: rgba(220, 38, 38, 0.1);
+    transform: scale(1.1);
+}
+
+.read-button.speaking {
+    animation: pulse 2s infinite;
+    background: rgba(220, 38, 38, 0.2);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.read-button.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.listening-indicator {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background: rgba(220, 38, 38, 0.2);
+    border-radius: 20px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    animation: fade 1s infinite;
+}
+
+@keyframes fade {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 0.4; }
+}
+
+.instructions-main[data-text-size='normal'] {
+    font-size: 1rem;
+}
+
+.instructions-main[data-text-size='large'] {
+    font-size: 1.15rem;
+}
+
+.instructions-main[data-text-size='larger'] {
+    font-size: 1.3rem;
+}
+
+/* Keep other text size adjustments */
+[data-text-size='large'] .chapter h2 {
+    font-size: 1.35rem;
+}
+
+[data-text-size='larger'] .chapter h2 {
+    font-size: 1.5rem;
+}
+.contrast-toggle {
+    position: absolute;
+    top: 35px;
+    left: 20px;
+    width: auto;
+    height: auto;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 2px solid var(--accent-red);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+@media screen and (max-height: 800px), (max-width: 768px) {
+    .title-container {
+        margin-top: 45px;
+        padding-left: 20px;
+    }
+    
+    .contrast-toggle {
+        top: 15px;
+        left: 10px;
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+}
+
+.contrast-toggle:hover {
+    transform: scale(1.05);
+    background: var(--text-primary);
+    color: var(--bg-dark);
+}
+
+.contrast-toggle:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-red);
+}
+
+/* High contrast mode styles */
+.high-contrast {
+    --primary-color: #ffffff;
+    --secondary-color: #ffffff;
+    --bg-dark: #000000;
+    --bg-card: #000000;
+    --text-primary: #ffffff;
+    --text-secondary: #ffffff;
+    --accent-red: #ffffff;
+}
+
+.high-contrast .chapter {
+    border: 2px solid white;
+}
+
+.high-contrast .command {
+    background: black;
+    border: 2px solid white;
+    color: white;
+}
+
+.high-contrast .key-command {
+    background: black;
+    border: 2px solid white;
+    color: white;
+}
+
+.high-contrast .tip-item {
+    background: black;
+    border: 2px solid white;
+}
+
+.high-contrast .chapter-number {
+    background: black;
+    border: 2px solid white;
+}
+
+.high-contrast .game-title {
+    background: white;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: white;
+    text-shadow: none;
+}
+
+
